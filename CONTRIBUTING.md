@@ -20,7 +20,7 @@ gitlint install-hook
 
 ## Submitting an addition
 
-### Application requirements
+### Project requirements
 
 To be considered for inclusion, a project must:
 
@@ -35,14 +35,4 @@ There are no minimum requirements for GitHub stars, downloads, external users, o
 
 ### Editing README
 
-Put your project under an existing suitable section (e.g., "### Caching"). If no relevant section exists, add a new one. The following sections currently have no candidates:
-
-- Drivers and ODMs
-- Query and performance optimization
-- Database administration
-- Monitoring and observability
-- Migration and backup
-- Testing and development tools
-- Command-line tools
-- GUI and web interfaces
-- Integrations
+Put your project under an existing suitable section (e.g., "### Caching"). If no relevant section exists, add a new one.
