@@ -2,7 +2,7 @@
 
 A curated list of emerging and lesser-known open-source MongoDB libraries, tools, frameworks, and applications.
 
-Discover promising projects before they become widely adopted, explore alternatives to established solutions.
+Discover promising projects before they become widely adopted and explore alternatives to established solutions.
 
 ## Why this list exists
 
