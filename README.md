@@ -10,19 +10,6 @@ New open-source projects often face a chicken-and-egg problem: they need visibil
 
 This list aims to bridge that gap by helping developers discover useful software regardless of its popularity. Projects do not need an established user base, a minimum GitHub star count, or a stable major release to be included.
 
-## Contents
-
-- Drivers and ODMs
-- Caching
-- Query and performance optimization
-- Database administration
-- Monitoring and observability
-- Migration and backup
-- Testing and development tools
-- Command-line tools
-- GUI and web interfaces
-- Integrations
-
 ## Projects
 
 ### Caching
