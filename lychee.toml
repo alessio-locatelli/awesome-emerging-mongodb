@@ -1,9 +1,12 @@
 cache = true
 
-max_cache_age = "14d"
+# The default is 1d. We override it to avoid redundant network I/O; it is unlikely that a well-maintained GitHub repository disappears just a few days after inclusion.
+max_cache_age = "7d"
 
+# The default is 100..=103,200..=299. We override it because access controls, rate limits, and transient server failures do not prove a link is missing.
 accept = "200..=204,400,401,403,405,429,500,503,504"
 
+# The default is get. We override it because link existence checks should avoid downloading response bodies.
 method = "head"
 
 exclude_path = [
