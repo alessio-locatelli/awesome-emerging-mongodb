@@ -29,23 +29,6 @@ This list aims to bridge that gap by helping developers discover useful software
 
 - [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) - Client-side query caching for PyMongo with automatic change-stream invalidation and optional shared caching across processes.
 
-## Contributing
-
-Project suggestions are welcome, including submissions from project maintainers.
-
-To be considered for inclusion, a project must:
-
-- Provide meaningful functionality for MongoDB users.
-- Be available under an open-source license.
-- Have existed for at least 30 days.
-- Provide sufficient documentation to install and use the software.
-- Have relevant automated quality checks configured in CI.
-- Be functional and maintained.
-
-There are no minimum requirements for GitHub stars, downloads, external users, or release versions.
-
-Submit a pull request to add a project, correct an existing entry, or request its removal.
-
 ## Support emerging projects
 
 If you discover a useful project, consider trying it, reporting issues, providing feedback, contributing, or starring its repository.
