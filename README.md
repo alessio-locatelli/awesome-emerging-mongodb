@@ -25,7 +25,9 @@ This list aims to bridge that gap by helping developers discover useful software
 
 ## Projects
 
-<!-- Add populated categories and project entries here. -->
+### Caching
+
+- [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) - Client-side query caching for PyMongo with automatic change-stream invalidation and optional shared caching across processes.
 
 ## Contributing
 
