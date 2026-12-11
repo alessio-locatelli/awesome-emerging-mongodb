@@ -1,0 +1,13 @@
+[default]
+extend-ignore-words-re = ["[A-Z]{2}", "[A-Z]{3}", "yoy", "nin"]
+
+extend-ignore-re = [
+  # Line ignore with trailing "spellchecker:disable-line".
+  "(?Rm)^.*#\\s*spellchecker:disable-line$",
+  "np\\.arange",
+]
+
+[files]
+extend-exclude = [
+  ".gitignore",
+]

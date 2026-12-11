@@ -1,0 +1,14 @@
+cache = true
+
+max_cache_age = "14d"
+
+accept = "200..=204,400,401,403,405,429,500,503,504"
+
+method = "head"
+
+exclude_path = [
+  "lychee.toml",
+  "package-lock.json",
+]
+
+exclude_all_private = true
