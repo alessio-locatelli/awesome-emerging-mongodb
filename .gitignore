@@ -1,0 +1,6 @@
+.claude/
+.agents/
+.codex/
+.cache/
+node_modules/
+.lycheecache

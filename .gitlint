@@ -1,0 +1,9 @@
+[general]
+contrib=contrib-title-conventional-commits,CT1
+ignore=body-is-missing
+
+[body-max-line-length]
+line-length=100
+
+[body-min-length]
+min-length=3
