@@ -38,4 +38,4 @@ repos:
         entry: npm run format:check --
         language: system
         pass_filenames: false
-        types_or: [markdown, yaml, json]
+        types_or: [markdown, yaml, json, jsonc]
