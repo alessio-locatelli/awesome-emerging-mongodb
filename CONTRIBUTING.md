@@ -10,10 +10,12 @@ Submit a pull request to add a project, correct an existing entry, or request it
 - [gitlint](https://github.com/jorisroovers/gitlint)
 - Node.js 22 or later
 
-## Installing hooks
+## Installing hooks and linters
 
 ```bash
-prek install --verbose --force && gitlint install-hook
+npm ci
+prek install --verbose --force
+gitlint install-hook
 ```
 
 ## Submitting an addition
