@@ -31,6 +31,8 @@ To be considered for inclusion, a project must:
 - Have relevant automated quality checks configured in CI.
 - Be functional and maintained.
 
+Maintainers record evaluated projects, including rejected candidates, in [analyzed.md](analyzed.md).
+
 There are no minimum requirements for GitHub stars, downloads, external users, or release versions.
 
 ### Editing README
