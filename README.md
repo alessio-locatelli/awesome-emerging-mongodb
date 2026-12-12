@@ -12,9 +12,22 @@ This list aims to bridge that gap by helping developers discover useful software
 
 ## Projects
 
+### Backup and Restore
+
+- [Portabase](https://github.com/Portabase/portabase) - Self-hosted backup scheduling and restores for MongoDB, including Atlas and self-hosted replica sets.
+
 ### Caching
 
 - [client-query-cache](https://github.com/alessio-locatelli/client-query-cache) - Client-side query caching for PyMongo with automatic change-stream invalidation and optional shared caching across processes.
+
+### Data Replication
+
+- [OLake Go](https://github.com/datazip-inc/olake-go) - Replicates MongoDB collections to Apache Iceberg or Parquet with parallel full loads and change data capture.
+
+### GUI Tools
+
+- [MQLens](https://github.com/mqlens/mqlens-mongodb) - Desktop MongoDB client with an aggregation pipeline builder, visual explain plans, and schema analysis.
+- [Rustyrobo](https://github.com/Tatayoyoh/rustyrobo) - Rust rewrite of Robo 3T with document editing, an embedded shell, and support for MongoDB 3.6 through 8.x.
 
 ## Support emerging projects
 
@@ -23,6 +36,8 @@ If you discover a useful project, consider trying it, reporting issues, providin
 If you find this list useful, star it to bookmark it and help others discover it.
 
 ## Related lists
+
+We evaluate projects independently of other lists. Listed projects can stay here as they gain adoption.
 
 For established projects and other MongoDB resources, see:
 

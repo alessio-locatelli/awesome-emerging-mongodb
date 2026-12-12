@@ -1,5 +1,5 @@
 {
-  "globs": ["README.md", "CONTRIBUTING.md"],
+  "globs": ["README.md", "CONTRIBUTING.md", "analyzed.md"],
   "config": {
     "line-length": false,
   },
