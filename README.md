@@ -14,7 +14,7 @@ This list aims to bridge that gap by helping developers discover useful software
 
 ### Backup and Restore
 
-- [Portabase](https://github.com/Portabase/portabase) - Self-hosted backup scheduling and restores for MongoDB, including Atlas and self-hosted replica sets.
+- [Portabase](https://github.com/Portabase/portabase) - Self-hosted backup scheduling and restores for MongoDB, including Atlas and self-hosted replica sets ([MongoDB setup guide](https://portabase.io/docs/agent/db/mongodb)).
 
 ### Caching
 
