@@ -1,9 +1,14 @@
 [general]
 contrib=contrib-title-conventional-commits,CT1
 ignore=body-is-missing
+regex-style-search=true
 
 [body-max-line-length]
 line-length=100
 
 [body-min-length]
 min-length=3
+
+[ignore-by-author-name]
+regex=^dependabot\[bot\]$
+ignore=body-max-line-length
