@@ -1,5 +1,5 @@
 [general]
-contrib=contrib-title-conventional-commits,CT1
+contrib=contrib-title-conventional-commits
 ignore=body-is-missing
 regex-style-search=true
 
