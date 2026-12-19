@@ -9,9 +9,4 @@ accept = "200..=204,403,429,500,503,504"
 # The default is get. We override it because link existence checks should avoid downloading response bodies.
 method = "head"
 
-exclude_path = [
-  "lychee.toml",
-  "package-lock.json",
-]
-
 exclude_all_private = true
