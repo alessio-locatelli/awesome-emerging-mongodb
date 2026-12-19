@@ -45,6 +45,18 @@ Use the canonical public source repository as the project URL when one exists. O
 
 ## Projects
 
+### Adminer
+
+- URL: <https://github.com/vrana/adminer>
+- Evaluated: 2026-12-19
+- License: Apache-2.0 OR GPL-2.0-only, as declared in the [license file](https://github.com/vrana/adminer/blob/main/LICENSE) and [Composer manifest](https://github.com/vrana/adminer/blob/main/composer.json). The license covers the [MongoDB driver plugin](https://github.com/vrana/adminer/blob/main/plugins/drivers/mongo.php).
+- Created: 2010-04-25
+- CI: The [pull request workflow](https://github.com/vrana/adminer/blob/main/.github/workflows/ci.yml) runs unit tests, PHP_CodeSniffer, PHPStan and ESLint, and [passed on December 17](https://github.com/vrana/adminer/actions/runs/50054525188). PHP_CodeSniffer covers the MongoDB driver plugin. PHPStan does not.
+- Documentation: The [README](https://github.com/vrana/adminer#readme) lists MongoDB among the plugin-supported databases, and the [plugins page](https://www.adminer.org/en/plugins/) explains how to install driver plugins next to the single-file `adminer.php`.
+- Relevance: The MongoDB driver plugin browses, inserts, updates and deletes documents and manages databases, collections and indexes. The driver labels itself [MongoDB alpha](https://github.com/vrana/adminer/blob/main/plugins/drivers/mongo.php#L4).
+- Functionality and maintenance: [Version 6.3.3](https://github.com/vrana/adminer/releases/tag/v6.3.3) was released on December 18, 2026, and the plugins page offers the matching MongoDB driver download. The driver received [MongoDB-specific fixes](https://github.com/vrana/adminer/commits/main/plugins/drivers/mongo.php) in November and December 2026.
+- Status: accepted
+
 ### Aqua Data Studio
 
 - URL: <https://aquadatastudio.com/>
@@ -84,6 +96,18 @@ Use the canonical public source repository as the project URL when one exists. O
 - Documentation: The [README](https://github.com/phuthuycoding/dbclone#readme) covers installation, Docker prerequisites, connection profiles and cloning selected collections.
 - Relevance: Copies MongoDB databases or collections between servers using streamed dump and restore operations.
 - Functionality and maintenance: The [v0.3.0 release](https://github.com/phuthuycoding/dbclone/releases/tag/v0.3.0) was published in November 2026, and CI passed on November 22.
+- Status: accepted
+
+### DbGate
+
+- URL: <https://github.com/dbgate/dbgate>
+- Evaluated: 2026-12-19
+- License: GPL-3.0 for the community edition, including the [MongoDB plugin](https://github.com/dbgate/dbgate/blob/master/plugins/dbgate-plugin-mongo/package.json). The [README](https://github.com/dbgate/dbgate#readme) reserves legacy MongoDB 4 support for the commercial Premium edition.
+- Created: 2019-12-24
+- CI: The [integration and unit test run](https://github.com/dbgate/dbgate/actions/runs/50070790718) passed, including [document CRUD tests against MongoDB](https://github.com/dbgate/dbgate/blob/master/integration-tests/__tests__/collection.spec.js). That workflow merges private Premium sources before testing. The [community desktop build](https://github.com/dbgate/dbgate/actions/runs/50070820089) of v7.4.0 also passed.
+- Documentation: The [README](https://github.com/dbgate/dbgate#readme) covers installation and MongoDB features, and the [environment variable reference](https://docs.dbgate.io/dbgate/customization/env-variables/) documents preconfigured MongoDB connections.
+- Relevance: Desktop and self-hosted web database manager with MongoDB document browsing and editing, a JSON view and a Mongo JavaScript editor.
+- Functionality and maintenance: [Version 7.4.0](https://github.com/dbgate/dbgate/releases/tag/v7.4.0) was released on December 17, 2026, with [community Docker images](https://github.com/dbgate/dbgate/actions/runs/50070820393) and desktop builds.
 - Status: accepted
 
 ### DBMCP
@@ -142,6 +166,16 @@ Use the canonical public source repository as the project URL when one exists. O
 - Functionality and maintenance: [Version 1.1.0 is published on PyPI](https://pypi.org/project/flask-mongoengine-3/), and a [pagination bug fix](https://github.com/idoshr/flask-mongoengine/pull/16) was merged in November 2025.
 - Status: accepted
 
+### Genghis
+
+- URL: <https://github.com/bobthecow/genghis>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2011-09-17
+- CI: The [Travis CI configuration](https://github.com/bobthecow/genghis/blob/master/.travis.yml) targets PHP 5.4 and 5.5. No CI runs could be verified, and the repository is archived.
+- Status: rejected
+- Rejection reason: The archived project has no verifiable CI runs.
+
 ### Leaf ORM
 
 - URL: <https://github.com/eman-development-design/Leaf-Orm>
@@ -195,6 +229,40 @@ Use the canonical public source repository as the project URL when one exists. O
 - Status: rejected
 - Rejection reason: No open-source license for the MongoDB client was found.
 
+### mongo-express
+
+- URL: <https://github.com/mongo-express/mongo-express>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2012-04-23
+- CI: [Passing builds, Mocha tests against ephemeral MongoDB servers, and linting](https://github.com/mongo-express/mongo-express/actions/runs/49391128167) on Node.js 22, 24 and 26.
+- Documentation: The [README](https://github.com/mongo-express/mongo-express#readme) covers npm, middleware and Docker usage, and MongoDB connection configuration.
+- Relevance: Self-hosted web admin interface for browsing and editing MongoDB databases, collections, documents and GridFS files.
+- Functionality and maintenance: The latest [npm release](https://www.npmjs.com/package/mongo-express) is 1.1.0-rc-4 from February 2026. Changes such as [server-side read-only enforcement](https://github.com/mongo-express/mongo-express/pull/1900) were merged in July 2026, and CI passed on December 14.
+- Status: accepted
+
+### mongo-gui
+
+- URL: <https://github.com/arunbandari/mongo-gui>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2019-11-30
+- CI: The only [workflow](https://github.com/arunbandari/mongo-gui/blob/master/.github/workflows/publish-to-npm.yml) publishes tagged versions to npm without running tests, linting or builds.
+- Status: rejected
+- Rejection reason: Automated quality checks are not configured in CI.
+
+### MongoBuddy
+
+- URL: <https://github.com/terebentina/mongo-buddy>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2026-03-20
+- CI: The [release workflow](https://github.com/terebentina/mongo-buddy/blob/main/.github/workflows/release.yml) runs type checks, linting, Vitest suites and builds on Windows, macOS and Linux before publishing. The [v2.26.0 run](https://github.com/terebentina/mongo-buddy/actions/runs/47165093680) passed.
+- Documentation: The [README](https://github.com/terebentina/mongo-buddy#readme) covers downloads, connecting with a MongoDB URI, querying and bulk updates.
+- Relevance: Desktop MongoDB client with inline document editing, filter and aggregation queries, and query history.
+- Functionality and maintenance: [Version 2.26.0](https://github.com/terebentina/mongo-buddy/releases/tag/v2.26.0) was released on December 3, 2026, with Windows, macOS and Linux builds.
+- Status: accepted
+
 ### MongoDB Atlas
 
 - URL: <https://www.mongodb.com/products/platform/atlas-database>
@@ -222,6 +290,14 @@ Use the canonical public source repository as the project URL when one exists. O
 - Status: rejected
 - Rejection reason: No open-source license for the management service was found.
 
+### MongoDB Compass
+
+- URL: <https://github.com/mongodb-js/compass>
+- Evaluated: 2026-12-19
+- License: [SSPL-1.0](https://github.com/mongodb-js/compass/blob/main/LICENSE). The Open Source Initiative states that the [SSPL is not an open-source license](https://opensource.org/blog/the-sspl-is-not-an-open-source-license).
+- Status: rejected
+- Rejection reason: The MongoDB GUI is not available under an open-source license.
+
 ### mongodb-to-elasticsearch
 
 - URL: <https://github.com/dataworkstr/mongodb-to-elasticsearch>
@@ -232,6 +308,30 @@ Use the canonical public source repository as the project URL when one exists. O
 - CI: No CI configuration in the public repository.
 - Status: rejected
 - Rejection reason: Automated quality checks are not configured in CI.
+
+### Mongoku
+
+- URL: <https://github.com/huggingface/Mongoku>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2018-02-10
+- CI: [Passing formatting, linting, type checks, Vitest tests and builds](https://github.com/huggingface/Mongoku/actions/runs/49846453401).
+- Documentation: The [README](https://github.com/huggingface/Mongoku#readme) covers npm and Docker installation, default MongoDB hosts and read-only mode.
+- Relevance: Self-hosted web client for querying, inserting, editing and deleting MongoDB documents, with mappings for navigating between related documents.
+- Functionality and maintenance: [Version 2.12.0](https://www.npmjs.com/package/mongoku) was published to npm on December 4, 2026, and a [basic authentication fix](https://github.com/huggingface/Mongoku/pull/204) was merged on December 16.
+- Status: accepted
+
+### Mongonaut
+
+- URL: <https://github.com/withzu/mongonaut>
+- Evaluated: 2026-12-19
+- License: MIT
+- Created: 2025-02-01
+- CI: [Passing formatting, linting, type checks and build](https://github.com/withzu/mongonaut/actions/runs/50498487810), plus a [Docker image build](https://github.com/withzu/mongonaut/actions/runs/50498487783).
+- Documentation: The [README](https://github.com/withzu/mongonaut#readme) and [installation guide](https://mongonaut.org/installation) cover Docker deployment, the MongoDB connection URL and authentication.
+- Relevance: Self-hosted web interface for browsing, querying and editing MongoDB documents as Extended JSON while preserving BSON types.
+- Functionality and maintenance: [Version 1.4.0](https://github.com/withzu/mongonaut/releases/tag/v1.4.0) was released on December 17, 2026, with AMD64 and ARM64 container images.
+- Status: accepted
 
 ### mongoose-profiler
 
