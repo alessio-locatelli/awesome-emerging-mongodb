@@ -268,7 +268,7 @@ Use the canonical public source repository as the project URL when one exists. O
 - URL: <https://www.mongodb.com/products/platform/atlas-database>
 - Submitted: [awesome-mongodb #25](https://github.com/ramnes/awesome-mongodb/pull/25), [#59](https://github.com/ramnes/awesome-mongodb/pull/59)
 - Evaluated: 2026-12-18
-- License: Commercial hosted service under the [MongoDB Cloud Terms of Service](https://www.mongodb.com/legal/terms-and-conditions/cloud). MongoDB confirms that the [Atlas service software is closed source](https://www.mongodb.com/community/forums/t/question-about-ssplv1/136914/2).
+- License: Commercial hosted service under the [MongoDB Cloud Terms of Service](https://www.mongodb.com/legal/terms-and-conditions/cloud). MongoDB confirms that the [Atlas service software is closed source](https://web.archive.org/web/20260201134257/https://www.mongodb.com/community/forums/t/question-about-ssplv1/136914/2).
 - Status: rejected
 - Rejection reason: The managed database service is not available under an open-source license.
 
@@ -340,7 +340,7 @@ Use the canonical public source repository as the project URL when one exists. O
 - Evaluated: 2026-12-18
 - License: MIT
 - Created: 2019-04-12
-- CI: The [lint and test workflow](https://github.com/kelp404/mongoose-profiler/blob/master/.github/workflows/test.yml) targets `ubuntu-20.04`, a GitHub-hosted runner image [retired in April 2025](https://github.blog/changelog/2025-01-15-github-actions-ubuntu-20-runner-image-brownout-dates-and-other-breaking-changes/). No retained successful runs were found.
+- CI: The [lint and test workflow](https://github.com/kelp404/mongoose-profiler/blob/master/.github/workflows/test.yml) targets `ubuntu-20.04`, a GitHub-hosted runner image [retired in April 2025](https://blog.github.com/changelog/2025-01-15-github-actions-ubuntu-20-runner-image-brownout-dates-and-other-breaking-changes/). No retained successful runs were found.
 - Status: rejected
 - Rejection reason: The configured CI tests cannot run on the retired runner image.
 
@@ -380,10 +380,10 @@ Use the canonical public source repository as the project URL when one exists. O
 
 ### NoSQL Manager for MongoDB
 
-- URL: <https://www.nosqlmanager.com/>
+- URL: <https://www.mongodbmanager.com/>
 - Submitted: [awesome-mongodb #54](https://github.com/ramnes/awesome-mongodb/pull/54)
 - Evaluated: 2026-12-18
-- License: Vendor-issued [commercial application licenses](https://www.nosqlmanager.com/purchase?lic=site). No open-source license for the MongoDB client was found.
+- License: Vendor-issued [commercial application licenses](https://www.mongodbmanager.com/purchase?lic=site). No open-source license for the MongoDB client was found.
 - Status: rejected
 - Rejection reason: No open-source license for the MongoDB client was found.
 
