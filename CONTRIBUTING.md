@@ -18,6 +18,8 @@ prek install --verbose --force
 gitlint install-hook
 ```
 
+CI runs the same hooks on every pull request and checks each commit message with gitlint. Commit titles must follow [Conventional Commits](https://www.conventionalcommits.org/).
+
 ## Submitting an addition
 
 ### Project requirements
