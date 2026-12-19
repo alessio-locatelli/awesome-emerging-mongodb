@@ -31,7 +31,13 @@ This list aims to bridge that gap by helping developers discover useful software
 
 ### GUI Tools
 
+- [Adminer](https://github.com/vrana/adminer) - Single-file PHP database manager with an alpha MongoDB driver plugin for browsing and editing documents ([plugin installation](https://www.adminer.org/en/plugins/)).
+- [DbGate](https://github.com/dbgate/dbgate) - Desktop and self-hosted web database manager with MongoDB document editing, a JSON view, and a JavaScript query editor.
 - [LibreDB Studio](https://github.com/libredb/libredb-studio) - Self-hosted browser and desktop database client with MongoDB collection and query management.
+- [mongo-express](https://github.com/mongo-express/mongo-express) - Self-hosted web admin interface for MongoDB databases, collections, documents, and GridFS files.
+- [MongoBuddy](https://github.com/terebentina/mongo-buddy) - Lightweight desktop MongoDB client with inline document editing, aggregation queries, and query history.
+- [Mongoku](https://github.com/huggingface/Mongoku) - Self-hosted web client for querying and editing MongoDB documents, with mappings for navigating between related documents.
+- [Mongonaut](https://github.com/withzu/mongonaut) - Self-hosted web interface that edits documents as Extended JSON to preserve BSON types, with OIDC and database- and collection-level permissions.
 - [MQLens](https://github.com/mqlens/mqlens-mongodb) - Desktop MongoDB client with an aggregation pipeline builder, visual explain plans, and schema analysis.
 - [Rustyrobo](https://github.com/Tatayoyoh/rustyrobo) - Rust rewrite of Robo 3T with document editing, an embedded shell, and support for MongoDB 3.6 through 8.x.
 
