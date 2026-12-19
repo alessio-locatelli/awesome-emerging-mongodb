@@ -1,6 +1,15 @@
 {
-  "globs": ["README.md", "CONTRIBUTING.md", "analyzed.md"],
+  "globs": ["README.md", "CONTRIBUTING.md", "analyzed.md", "AGENTS.md"],
   "config": {
     "line-length": false,
   },
+  "overrides": [
+    {
+      "filter": ["AGENTS.md"],
+      "config": {
+        "single-title": false,
+      },
+      "combine": "merge",
+    },
+  ],
 }
