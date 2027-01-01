@@ -148,7 +148,7 @@ Use the canonical public source repository as the project URL when one exists. O
 - Evaluated: 2026-12-18
 - License: The current [README](https://github.com/fictionco/fiction#license) declares GPLv2, while the [package manifest](https://github.com/fictionco/fiction/blob/dev/package.json) declares MIT. Both are open-source licenses, although the declarations differ.
 - Created: 2019-03-04
-- CI: GitHub's [scheduled CodeQL analysis](https://github.com/fictionco/fiction/actions/runs/24185601242) passed in April 2026.
+- CI: The repository is unmaintained.
 - Documentation: The original [MongoDB integration instructions](https://github.com/fictionco/fiction/blob/dev/.ref/.ref-old/.ref/__docs/integrations/mongo-local/index.md) are preserved in the historical reference tree. The current [core package](https://github.com/fictionco/fiction/blob/dev/@fiction/core/package.json) uses PostgreSQL dependencies and has no MongoDB driver dependency. No current MongoDB usage guide was found.
 - Status: rejected
 - Rejection reason: The maintained version no longer documents how to use the submitted MongoDB integration.
